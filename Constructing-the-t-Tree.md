@@ -1,2 +1,21 @@
+# Hardware
+
 ![The Logic Level Converter circuit, via Adafruit.](https://cdn-learn.adafruit.com/assets/assets/000/064/121/medium640/led_strips_raspi_NeoPixel_Level_Shifted_bb.jpg?1540314807)
+
 The Logic Level Converter circuit, [via Adafruit.](https://tinyurl.com/2mfpxwbm)
+
+***
+
+# Resources Used
+
+[Pure Data](https://puredata.info/)
+
+[GuitarAMI SPU](https://github.com/edumeneses/GuitarAMI)
+
+[Open Sound Control (OSC)](https://opensoundcontrol.stanford.edu/index.html)
+
+[Python](https://www.python.org/)
+
+[Pi Sound](https://blokas.io/pisound/)
+
+[libmapper](https://libmapper.github.io/)
