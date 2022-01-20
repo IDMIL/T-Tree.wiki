@@ -1,1 +1,2 @@
-![The Logic Level Converter circuit, via Adafruit. (https://tinyurl.com/2mfpxwbm).](https://tinyurl.com/2mfpxwbm)
+![The Logic Level Converter circuit, via Adafruit.](https://cdn-learn.adafruit.com/assets/assets/000/064/121/medium640/led_strips_raspi_NeoPixel_Level_Shifted_bb.jpg?1540314807)
+The Logic Level Converter circuit, [via Adafruit.](https://tinyurl.com/2mfpxwbm)
