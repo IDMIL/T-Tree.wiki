@@ -16,7 +16,11 @@
 | Gravel 1/2 30 KG                  | 1        | $3.98                | Base weight                   |
 | Patio Umbrella Base Weight Bag    | 1        | $18.99               | Base weight                   |
 
+Note that there is no reason to mix and match PVC and ABS; these were simply the materials available to us at the time.
+
 Also note that we spray-painted the t-Tree for aesthetic purposes, but as this step was not strictly necessary, we have omitted the spray paint from the Bill of Materials.
+
+***
 
 # Hardware
 | Component                                 | Quantity | Price Per Unit (CAD) | Use                             |
@@ -29,6 +33,8 @@ Also note that we spray-painted the t-Tree for aesthetic purposes, but as this s
 | 5V 4A (4000mA) Power Supply UL Listed     | 1        | $14.95               | Power Branch lighting           |
 | 3.5mm Male to Male Stereo Aux Cord        | 1        | N/A (Borrowed)       | Connect speaker to sound output |
 | Raspberry Pi 4                            | 1        | N/A (Borrowed)       | Control t-Tree                  |
+
+***
 
 # Software
 | Tool      | Use                            |
