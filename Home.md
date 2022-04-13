@@ -1,5 +1,7 @@
 Welcome to the t-Tree wiki!
 
+![The t-Tree being constructed](https://raw.githubusercontent.com/IDMIL/T-Tree/master/doc/t-tree_construction.jpg)
+
 Here are some videos of the t-Tree in action:
 
 - [t-Tree demo with two t-Sticks](https://youtu.be/8suQ4_MRkkU)
