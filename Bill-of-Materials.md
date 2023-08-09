@@ -18,7 +18,7 @@
 
 Note that there is no reason to mix and match PVC and ABS; these were simply the materials available to us at the time.
 
-Also note that we spray-painted the t-Tree for aesthetic purposes, but as this step was not strictly necessary, we have omitted the spray paint from the Bill of Materials.
+Also note that we spray-painted the T-Tree 1.0 for aesthetic purposes, but as this step was not strictly necessary, we have omitted the spray paint from the Bill of Materials.
 
 ***
 
@@ -32,7 +32,7 @@ Also note that we spray-painted the t-Tree for aesthetic purposes, but as this s
 | 3-pin JST SM Plug + Receptacle Cable Set  | 4        | $1.49                | Modularly connect Branch lights |
 | 5V 4A (4000mA) Power Supply UL Listed     | 1        | $14.95               | Power Branch lighting           |
 | 3.5mm Male to Male Stereo Aux Cord        | 1        | N/A (Borrowed)       | Connect speaker to sound output |
-| Raspberry Pi 4                            | 1        | N/A (Borrowed)       | Control t-Tree                  |
+| Raspberry Pi 4                            | 1        | N/A (Borrowed)       | Control T-Tree 1.0                  |
 
 ***
 
@@ -41,5 +41,5 @@ Also note that we spray-painted the t-Tree for aesthetic purposes, but as this s
 |-----------|--------------------------------|
 | Pure Data | Managing software input/output |
 | Python    | Controlling LEDs               |
-| OSC       | Interconnecting t-Sticks       |
+| OSC       | Interconnecting T-Sticks       |
 | Pisound   | Operating system               |

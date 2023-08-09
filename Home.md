@@ -1,5 +1,5 @@
-Welcome to the t-Tree wiki!
+Welcome to the T-Tree wiki!
 
-![The t-Tree being constructed](https://raw.githubusercontent.com/wiki/IDMIL/T-Tree/images/t-tree_construction.jpg)
+![The T-Tree 1.0 being constructed](https://raw.githubusercontent.com/wiki/IDMIL/T-Tree/images/t-tree_construction.jpg)
 
-See the t-Tree in action [here](https://github.com/IDMIL/T-Tree/wiki/Videos).
+See the T-Tree in action [here](https://github.com/IDMIL/T-Tree/wiki/Videos).

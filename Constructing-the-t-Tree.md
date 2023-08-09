@@ -1,14 +1,14 @@
 # Structure
 
-[[/images/t-tree_pieces.jpg | Deconstructed t-Tree]]
+[[/images/t-tree_pieces.jpg | Deconstructed T-Tree 1.0]]
 
-The t-Tree, deconstructed.
+The T-Tree 1.0, deconstructed.
 
 # Hardware
 
-[[/images/t-tree_hardware.jpg | t-Tree Hardware]]
+[[/images/t-tree_hardware.jpg | T-Tree 1.0 Hardware]]
 
-Closeup of the t-Tree lighting and speaker.
+Closeup of the T-Tree 1.0 lighting and speaker.
 
 The NeoPixel wiring requires that the 3.3 volt signal from the Raspberry Pi be stepped up to a 5 volt signal. We implemented a circuit according to [instructions from AdaFruit](https://learn.adafruit.com/neopixels-on-raspberry-pi/raspberry-pi-wiring) (see diagram below).
 
