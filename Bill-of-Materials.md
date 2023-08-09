@@ -21,6 +21,7 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | 118 M1 Transition ABS/PVC White   | 2        | $6.36                | Joining ABS to PVC components |
 | Gravel 1/2 30 KG                  | 1        | $3.98                | Base weight                   |
 | Patio Umbrella Base Weight Bag    | 1        | $18.99               | Base weight                   |
+|                                   |          | $115.12              |                               |
 
 # Hardware for T-Tree 1.0
 | Component                                 | Quantity | Price Per Unit (CAD) | Use                             |
@@ -31,8 +32,9 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | GORILLA Micro Precise Super Glue - 5g     | 1        | $10.99               | Attach LED strips to Branches   |
 | 3-pin JST SM Plug + Receptacle Cable Set  | 4        | $1.49                | Modularly connect Branch lights |
 | 5V 4A (4000mA) Power Supply UL Listed     | 1        | $14.95               | Power Branch lighting           |
-| 3.5mm Male to Male Stereo Aux Cord        | 1        | N/A (Borrowed)       | Connect speaker to sound output |
-| Raspberry Pi 4                            | 1        | N/A (Borrowed)       | Control T-Tree 1.0                  |
+| 3.5mm Male to Male Stereo Aux Cord        | 1        | $8.99                | Connect speaker to sound output |
+| Raspberry Pi 4                            | 1        | $85.99               | Control T-Tree 1.0              |
+|                                           |          | $166.31              |                                 |
 
 ***
 
