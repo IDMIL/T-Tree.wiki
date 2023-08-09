@@ -79,9 +79,5 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | 40-Pin GPIO Protoboard | $8.21 | 1 | $8.21 |
 | Logic-Level Shifter | $0.99 | 1 | $0.99 |
 | NeoPixels (2m, 60LEDs/m) | $72.36 | 1 | $72.36 |
-|  |  |  | $219.84 |
-
-
-
-
-
+| Raspberry Pi 4 | $55.00 | 1 | $55.00 |
+|  |  |  | $274.84 |
