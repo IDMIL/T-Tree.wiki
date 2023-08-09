@@ -1,4 +1,10 @@
-# Structure
+Note that there is no reason to mix and match PVC and ABS; these were simply the materials available to us at the time.
+
+Also note that we spray-painted the T-Tree 1.0 for aesthetic purposes, but as this step was not strictly necessary, we have omitted the spray paint from the Bill of Materials.
+
+Prices are estimated for sources inside Canada, local prices may vary.
+
+# Structure for T-Tree 1.0
 | Component                         | Quantity | Price Per Unit (CAD) | Use                           |
 |-----------------------------------|----------|----------------------|-------------------------------|
 | 3" x 3' ABS pipe                  | 2        | $13.48               | Brain, Trunk                  |
@@ -16,13 +22,7 @@
 | Gravel 1/2 30 KG                  | 1        | $3.98                | Base weight                   |
 | Patio Umbrella Base Weight Bag    | 1        | $18.99               | Base weight                   |
 
-Note that there is no reason to mix and match PVC and ABS; these were simply the materials available to us at the time.
-
-Also note that we spray-painted the T-Tree 1.0 for aesthetic purposes, but as this step was not strictly necessary, we have omitted the spray paint from the Bill of Materials.
-
-***
-
-# Hardware
+# Hardware for T-Tree 1.0
 | Component                                 | Quantity | Price Per Unit (CAD) | Use                             |
 |-------------------------------------------|----------|----------------------|---------------------------------|
 | Ultimate Ears UE Roll 2                   | 1        | N/A (Borrowed)       | Speaker                         |
@@ -36,10 +36,20 @@ Also note that we spray-painted the T-Tree 1.0 for aesthetic purposes, but as th
 
 ***
 
-# Software
-| Tool      | Use                            |
-|-----------|--------------------------------|
-| Pure Data | Managing software input/output |
-| Python    | Controlling LEDs               |
-| OSC       | Interconnecting T-Sticks       |
-| Pisound   | Operating system               |
+# Structure for T-Tree 2.0
+| Item | Unit Cost (CAD) | Count | Total Cost | Link |
+| --- | --- | --- | --- | --- |
+| 1" Socket x FIPT | $0.69 | 1 | $0.69 | https://www.grainger.ca/en/product/Female-Adapter%2C-1-in%2C-Schedule-40%2CWhite/p/WWG22FJ16 |
+| 4" Spigot x FIPT w/ plug | $23.36 | 1 | $23.36 | https://www.grainger.ca/en/product/FITTING-CLEANOUT-ADAPTER%2CPVC%2C4-IN/p/WWG1WKR9 |
+| 4" Spigot Plug | $12.71 | 1 | $12.71 | https://www.grainger.ca/en/product/Hex-Head-Plug%2C-4-in%2C-Schedule-40%2CWhite/p/WWG22FM75 |
+| 2" Spigot x FIPT | $4.84 | 5 | $24.20 | https://www.grainger.ca/en/product/FITTING-CLEANOUT-ADAPTOR-2INCH-PVC/p/WWG1WKG1 |
+| 1" Socket x MIPT | $11.66 | 1 | $11.66 | https://www.grainger.ca/en/product/MALE-ADAPTER%2C1-IN%2CMNPT-X-SLIP-SOCKE/p/WWG6MV37 |
+| 2" Spigot x MIPT | $5.48 | 5 | $27.40 | https://www.grainger.ca/en/product/MALE-FITTING-ADAPTER%2C2-IN%2CABS/p/WWG1WJL8 |
+| 1" Socket x 2" Socket adapter | $24.42 | 1 | $24.42 | https://www.grainger.ca/en/product/REDUCING-COUPLING%2C2X1-IN%2CSLIP%2CPVC/p/WWG2PMF6 |
+| 4" x 4" x 2" Socket | $33.00 | 1 | $33.00 | https://www.grainger.ca/en/product/REDUCING-SANITARY-TEE%2CPVC%2C4-X-4-X-2/p/WWG1WJR1 |
+| 2" Socket Wye | $3.65 | 4 | $14.60 | https://www.homedepot.ca/product/beam-45deg-tee-wye/1000106954 |
+| 10' 1" PVC Pipe | $29.98 | 1 | $29.98 | https://www.homedepot.ca/product/ipex-homerite-products-pvc-1-inches-x-10-ft-schedule-40-plain-end-pipe/1000101683 |
+| ABS Transition Cement | $9.45 | 1 | $9.45 | https://www.homedepot.ca/product/oatey-118-ml-transition-abs-pvc-white-c-/1000420499 |
+| PVC Primer/Cement | $23.19 | 1 | $23.19 | https://www.homedepot.ca/product/oatey-236-ml-purple-primer-pvc-handipack/1000821719 |
+| 1" 5-way Adapter | $6.90 | 1 | $6.90 | https://www.leevalley.com/en-ca/shop/garden/planting/greenhouse/112367-pvc-five-way-branch-connectors?item=EA280 |
+|  |  |  | $241.56 |  |
