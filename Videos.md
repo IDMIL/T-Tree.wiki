@@ -1,5 +1,6 @@
-Here are some videos of the T-Tree 1.0 in action:
+# T-Tree 1.0 Videos
 
-- [T-Tree 1.0 demo with two T-Sticks](https://youtu.be/8suQ4_MRkkU)
-- [Early test of the T-Tree 1.0](https://youtube.com/shorts/9sHpBMa_IuU?feature=share)
-- [Demonstrating the T-Tree 1.0 with one T-Stick](https://youtube.com/shorts/6wNs4khzXhc?feature=share)
+[![T-Tree 1.0 presentation thumbnail](https://i3.ytimg.com/vi/A_XWCr1VV68/hqdefault.jpg)](https://www.youtube.com/watch?v=A_XWCr1VV68)
+[![T-Tree 1.0 Demo with Two T-Sticks](https://i3.ytimg.com/vi/8suQ4_MRkkU/hqdefault.jpg)](https://youtu.be/8suQ4_MRkkU)
+[![Early test of the T-Tree 1.0](https://i3.ytimg.com/vi/9sHpBMa_IuU/hqdefault.jpg)](https://www.youtube.com/watch?v=9sHpBMa_IuU)
+[![Demonstrating the T-Tree 1.0 with one T-Stick](https://i3.ytimg.com/vi/6wNs4khzXhc/hqdefault.jpg)](https://www.youtube.com/watch?v=6wNs4khzXhc)
