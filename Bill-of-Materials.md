@@ -23,7 +23,7 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | Patio Umbrella Base Weight Bag    | 1        | $18.99               | Base weight                   |
 |                                   |          | $115.12              |                               |
 
-# Hardware for T-Tree 1.0
+# Electronics for T-Tree 1.0
 | Component                                 | Quantity | Price Per Unit (CAD) | Use                             |
 |-------------------------------------------|----------|----------------------|---------------------------------|
 | Ultimate Ears UE Roll 2                   | 1        | N/A (Borrowed)       | Speaker                         |
@@ -55,3 +55,25 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | PVC Primer/Cement | $23.19 | 1 | $23.19 | https://www.homedepot.ca/product/oatey-236-ml-purple-primer-pvc-handipack/1000821719 |
 | 1" 5-way Adapter | $6.90 | 1 | $6.90 | https://www.leevalley.com/en-ca/shop/garden/planting/greenhouse/112367-pvc-five-way-branch-connectors?item=EA280 |
 |  |  |  | $241.56 |  |
+
+| Item | Unit Cost | Count | Total Cost | Link |
+| --- | --- | --- | --- | --- |
+| 3-pin JST Plug Set | $2.07 | 10 | $20.70 | https://www.mouser.ca/ProductDetail/Adafruit/1663?qs=GURawfaeGuBbzkAfeSrhnA%3D%3D |
+| 5V 10A Power Supply | $41.33 | 1 | $41.33 | https://www.mouser.ca/ProductDetail/Adafruit/658?qs=GURawfaeGuBBC9hFTe3WqA%3D%3D |
+| Pushbutton | $2.07 | 4 | $8.28 | https://www.mouser.ca/ProductDetail/Adafruit/1440?qs=GURawfaeGuBeMHzMlwsG0w%3D%3D |
+| Speaker | $5.45 | 1 | $5.45 | https://www.mouser.ca/ProductDetail/Adafruit/3351?qs=JnzaLlyswt6j45IYpyaLvw%3D%3D |
+| Amplifier | $5.45 | 1 | $5.45 | https://www.mouser.ca/ProductDetail/Adafruit/2130?qs=GURawfaeGuAERP6YRZwNag%3D%3D |
+| Ethernet Port | $6.83 | 1 | $6.83 | https://www.mouser.ca/ProductDetail/Adafruit/4215?qs=PzGy0jfpSMvVv6yNTRbzwg%3D%3D |
+| 3.5mm TRS Port | $1.04 | 1 | $1.04 | https://www.mouser.ca/ProductDetail/Adafruit/3692?qs=r5DSvlrkXmIILgC65GdqqQ%3D%3D |
+| USB-A Port | $8.21 | 2 | $16.42 | https://www.mouser.ca/ProductDetail/Adafruit/4214?qs=PzGy0jfpSMtTH8qNngWgGA%3D%3D |
+| DC Barrel Jack | $4.07 | 1 | $4.07 | https://www.mouser.ca/ProductDetail/Adafruit/610?qs=GURawfaeGuBNEKBTBdnNgw%3D%3D |
+| DPDT Switch | $1.73 | 1 | $1.73 | https://www.mouser.ca/ProductDetail/Adafruit/3220?qs=0X%2FVfLRQkeNbalZ1M41TnA%3D%3D |
+| 3A Resettable Fuse | $1.15 | 1 | $1.15 | https://www.mouser.ca/ProductDetail/Littelfuse/30R300UPR?qs=PWhpLWeW8wdh0MLsW5ShDg%3D%3D |
+| 40-Pin GPIO Protoboard | $8.21 | 1 | $8.21 | https://www.mouser.ca/ProductDetail/Adafruit/4353?qs=d0WKAl%252BL4KZkzuNxc9oetA%3D%3D |
+| 40-Pin GPIO Cable | $4.07 | 1 | $4.07 | https://www.mouser.ca/ProductDetail/Adafruit/1988?qs=GURawfaeGuA61sDlPzRlbQ%3D%3D |
+| Micro USB B Cable | $2.07 | 2 | $4.14 | https://www.mouser.ca/ProductDetail/Raspberry-Pi/SC0732?qs=T%252BzbugeAwjgDO%252BS%252B%252Bwhihw%3D%3D |
+|  |  |  | $128.87 |  |
+
+
+
+
