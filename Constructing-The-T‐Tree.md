@@ -1,10 +1,10 @@
-# Structure
+# Structure of T-Tree 1.0
 
 [[/images/t-tree_pieces.jpg | Deconstructed T-Tree 1.0]]
 
 The T-Tree 1.0, deconstructed.
 
-# Hardware
+# Hardware of T-Tree 1.0
 
 [[/images/t-tree_hardware.jpg | T-Tree 1.0 Hardware]]
 
