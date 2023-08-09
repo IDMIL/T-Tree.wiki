@@ -56,6 +56,8 @@ Prices are estimated for sources inside Canada, local prices may vary.
 | 1" 5-way Adapter | $6.90 | 1 | $6.90 | https://www.leevalley.com/en-ca/shop/garden/planting/greenhouse/112367-pvc-five-way-branch-connectors?item=EA280 |
 |  |  |  | $241.56 |  |
 
+
+# Electronics for T-Tree 2.0
 | Item | Unit Cost | Count | Total Cost | Link |
 | --- | --- | --- | --- | --- |
 | 3-pin JST Plug Set | $2.07 | 10 | $20.70 | https://www.mouser.ca/ProductDetail/Adafruit/1663?qs=GURawfaeGuBbzkAfeSrhnA%3D%3D |
